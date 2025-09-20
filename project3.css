@@ -1,0 +1,140 @@
+/* Reset dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Navbar kecil */
+.navbar {
+  background: #0a192f;
+  padding: 12px 20px;
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar .logo {
+  text-decoration: none;
+  color: #64ffda;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.nav-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+}
+
+/* Section project detail */
+.project-detail {
+  padding: 40px 20px;
+  background: #f4f7f9;
+  min-height: 100vh;
+}
+
+.project-content {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.project-content h1 {
+  font-size: 24px;
+  margin-bottom: 16px;
+  color: #0a192f;
+}
+
+.project-content p {
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Gambar project */
+.project-img {
+  width: 100%;
+  border-radius: 10px;
+  margin: 20px 0;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Software list */
+.project-content h3 {
+  font-size: 18px;
+  margin: 18px 0 10px;
+  color: #0a192f;
+}
+
+.project-content ul {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 25px;
+}
+
+.project-content ul li {
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  background: #e9f5ff;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #0a192f;
+  transition: all 0.3s ease;
+}
+
+.project-content ul li:hover {
+  background: #64ffda;
+  color: #0a192f;
+  cursor: pointer;
+}
+
+/* Tombol CTA */
+.btn-hero {
+  display: inline-block;
+  background: #0a192f;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn-hero:hover {
+  background: #64ffda;
+  color: #0a192f;
+}
+
+/* Footer */
+footer {
+  font-size: 13px;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+  .project-content {
+    padding: 20px;
+  }
+
+  .project-content h1 {
+    font-size: 20px;
+  }
+
+  .nav-title {
+    font-size: 14px;
+  }
+}
